@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="panel.css" />
+  </head>
+  <body>
+    <div class="toolbar">
+      <button id="clear-btn" title="Clear all logs">Clear</button>
+      <label class="autoscroll-label">
+        <input type="checkbox" id="autoscroll" checked />
+        Auto-scroll
+      </label>
+      <span id="count-display">0 calls</span>
+    </div>
+
+    <div class="table-container" id="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th class="col-status">Status</th>
+            <th class="col-time">Time</th>
+            <th class="col-method">Method</th>
+            <th class="col-rpid">rpId</th>
+            <th class="col-url">URL</th>
+          </tr>
+        </thead>
+        <tbody id="log-body"></tbody>
+      </table>
+    </div>
+
+    <script src="panel.js"></script>
+  </body>
+</html>
